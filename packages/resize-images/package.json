@@ -46,10 +46,10 @@
     "generate-readme": "firebase ext:info .. --markdown > ../README.md"
   },
   "dependencies": {
-    "firebase-admin": "^14.2.0",
+    "firebase-admin": "^14.5.1",
     "firebase-functions": "^7.4.0",
     "p-queue": "^6.6.2",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "peerDependencies": {
     "firebase-functions": "^7.4.0",
